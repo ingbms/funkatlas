@@ -1,0 +1,793 @@
+﻿id;seite;bereich;anwendung;grenze;bedingungen;beschraenkungen;intervalle;quelle
+1*;8;9-59,750 kHz;Induktive Geräte;72 dBμA/m in 10 m;;;[[9000, 59750]];Quellen/AZ_vfg91_2025.pdf#page=8
+90*;8;9-148 kHz;Funkortungsgeräte;"46 dBμA/m in 10 m Entfernung bei einem
+Bezugswert von 100 Hz, außerhalb des
+Kernspinresonanz-Geräts (NMR).
+Abnahme der magnetischen Feldstärke um
+10 dB/ Dekade oberhalb von 100 Hz.";;"Für geschlossene Kernspinresonanz-
+Anwendungen (NMR) [j].";[[9000, 148000]];Quellen/AZ_vfg91_2025.pdf#page=8
+2;8;9-315 kHz;"Aktive medizinische
+Implantate";30 dBμA/m in 10 m;Arbeitszyklus: ≤ 10 %;;[[9000, 315000]];Quellen/AZ_vfg91_2025.pdf#page=8
+3;8;59,750-60,250 kHz;Induktive Geräte;42 dBμA/m in 10 m;;;[[59750, 60250]];Quellen/AZ_vfg91_2025.pdf#page=8
+4;8;60,250-74,750 kHz;Induktive Geräte;72 dBμA/m in 10 m;;;[[60250, 74750]];Quellen/AZ_vfg91_2025.pdf#page=8
+5;8;74,750-75,250 kHz;Induktive Geräte;42 dBμA/m in 10 m;;;[[74750, 75250]];Quellen/AZ_vfg91_2025.pdf#page=8
+6;8;75,250-77,250 kHz;Induktive Geräte;72 dBμA/m in 10 m;;;[[75250, 77250]];Quellen/AZ_vfg91_2025.pdf#page=8
+7;8;77,250-77,750 kHz;Induktive Geräte;42 dBμA/m in 10 m;;;[[77250, 77750]];Quellen/AZ_vfg91_2025.pdf#page=8
+8;8;77,750-90 kHz;Induktive Geräte;72 dBμA/m in 10 m;;;[[77750, 90000]];Quellen/AZ_vfg91_2025.pdf#page=8
+9;8;90-119 kHz;Induktive Geräte;42 dBμA/m in 10 m;;;[[90000, 119000]];Quellen/AZ_vfg91_2025.pdf#page=8
+10;8;119-128,6 kHz;Induktive Geräte;66 dBμA/m in 10 m;;;[[119000, 128600]];Quellen/AZ_vfg91_2025.pdf#page=8
+11;8;128,6-129,6 kHz;Induktive Geräte;42 dBμA/m in 10 m;;;[[128600, 129600]];Quellen/AZ_vfg91_2025.pdf#page=8
+12;8;129,6-135 kHz;Induktive Geräte;66 dBμA/m in 10 m;;;[[129600, 135000]];Quellen/AZ_vfg91_2025.pdf#page=8
+13;9;135-140 kHz;Induktive Geräte;42 dBμA/m in 10 m;;;[[135000, 140000]];Quellen/AZ_vfg91_2025.pdf#page=9
+14;9;140-148,5 kHz;Induktive Geräte;37,7 dBμA/m in 10 m;;;[[140000, 148500]];Quellen/AZ_vfg91_2025.pdf#page=9
+15;9;148,5-5 000 kHz [1];Induktive Geräte;"-15 dΒμΑ/m in 10 m je 10-kHz-Bandbreite.
+Außerdem gilt für Systeme, die in größeren
+Bandbreiten als 10 kHz betrieben werden,
+eine Gesamtfeldstärke von -5 dΒμΑ/m in 10
+m.";;;[[148500, 5000000]];Quellen/AZ_vfg91_2025.pdf#page=9
+91;9;148-5 000 kHz;Funkortungsgeräte;"-15 dBμA/m in 10 m Entfernung außerhalb
+des Kernspinresonanz-Geräts (NMR)";;"Für geschlossene Kernspinresonanz-
+Anwendungen (NMR) [j].";[[148000, 5000000]];Quellen/AZ_vfg91_2025.pdf#page=9
+16;9;315-600 kHz;"Aktive medizinische
+Implantate";-5 dBμA/m in 10 m;Arbeitszyklus: ≤ 10 %;"Diese Nutzungsbedingungen gelten nur
+für Implantate bei Tieren.";[[315000, 600000]];Quellen/AZ_vfg91_2025.pdf#page=9
+17*;9;400-600 kHz;"Geräte zur
+Funkfrequenzkennzeichnung (RFID)";"-8 dΒμΑ/m in 10 m je 10-kHz-Bandbreite.
+Außerdem gilt für Systeme, die in größeren
+Bandbreiten als 10 kHz betrieben werden,
+eine Gesamtfeldstärke von -5 dΒμΑ/m in 10
+m.";Bandbreite: ≥ 30 kHz;;[[400000, 600000]];Quellen/AZ_vfg91_2025.pdf#page=9
+85;9;442,2-450,0 kHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";7 dBμA/m in 10 m;Kanalabstand: ≥ 150 Hz;"Diese Nutzungsbedingungen gelten nur
+für Personenerkennungs- und
+Kollisionsschutzgeräte.";[[442200, 450000]];Quellen/AZ_vfg91_2025.pdf#page=9
+18;9;456,9-457,1 kHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";7 dBμA/m in 10 m;;"Diese Nutzungsbedingungen gelten nur
+für Geräte zur Notfallortung von
+Verschütteten und zur Ortung von
+Wertgegenständen.";[[456900, 457100]];Quellen/AZ_vfg91_2025.pdf#page=9
+19;9;984-7 484 kHz;"Verkehrs- und
+Verkehrstelematikgeräte";9 dBμA/m in 10 m;Arbeitszyklus: ≤ 1 %;"Diese Nutzungsbedingungen gelten nur
+für Eurobalise-Übertragungen zu Zügen
+bei Nutzung des Bands 27 090-27 100 kHz
+zur Energieübertragung unter den für das
+Band 28 festgelegten Bedingungen.";[[984000, 7484000]];Quellen/AZ_vfg91_2025.pdf#page=9
+20;9;3 155-3 400 kHz;Induktive Geräte;13,5 dBμA/m in 10 m;;;[[3155000, 3400000]];Quellen/AZ_vfg91_2025.pdf#page=9
+21;10;5 000-30 000 kHz [2];Induktive Geräte;"-20 dΒμΑ/m in 10 m je 10-kHz-Bandbreite.
+Außerdem gilt für Systeme, die in größeren
+Bandbreiten als 10 kHz betrieben werden,
+eine Gesamtfeldstärke von -5 dΒμΑ/m in
+10 m.";;;[[5000000, 30000000]];Quellen/AZ_vfg91_2025.pdf#page=10
+92;10;5 000-30 000 kHz;Funkortungsgeräte;"-5 dBμA/m in 10 m Entfernung außerhalb
+des Kernspinresonanz-Geräts (NMR)";;"Für geschlossene Kernspinresonanz-
+Anwendungen (NMR) [j].";[[5000000, 30000000]];Quellen/AZ_vfg91_2025.pdf#page=10
+22;10;6 765-6 795 kHz;Induktive Geräte;42 dBμA/m in 10 m;;;[[6765000, 6795000]];Quellen/AZ_vfg91_2025.pdf#page=10
+23;10;7 300-23 000 kHz;"Verkehrs- und
+Verkehrstelematikgeräte";-7 dBμA/m in 10 m;"Es gelten
+Antennenanforderungen [8].";"Diese Nutzungsbedingungen gelten nur
+für Eurobalise-Übertragungen zu Zügen
+bei Nutzung des Bands 27 090-27 100 kHz
+zur Energieübertragung unter den für das
+Band 28 festgelegten Bedingungen.";[[7300000, 23000000]];Quellen/AZ_vfg91_2025.pdf#page=10
+24;10;7 400-8 800 kHz;Induktive Geräte;9 dBμA/m in 10 m;;;[[7400000, 8800000]];Quellen/AZ_vfg91_2025.pdf#page=10
+25;10;10 200-11 000 kHz;Induktive Geräte;9 dBμA/m in 10 m;;;[[10200000, 11000000]];Quellen/AZ_vfg91_2025.pdf#page=10
+26;10;12 500-20 000 kHz;"Aktive medizinische
+Implantate";"-7 dBμA/m in 10 m innerhalb jeder
+Bandbreite von 10 kHz";Arbeitszyklus: ≤ 10 %;"Diese Nutzungsbedingungen gelten nur
+für Implantate bei Tieren zur
+Verwendung in Gebäuden.";[[12500000, 20000000]];Quellen/AZ_vfg91_2025.pdf#page=10
+27a;10;13 553-13 567 kHz;Induktive Geräte;42 dBμA/m in 10 m;"Es gelten Anforderungen an die
+Übertragungsmaske und die
+Antennen für alle kombinierten
+Frequenzsegmente [8], [9].";;[[13553000, 13567000]];Quellen/AZ_vfg91_2025.pdf#page=10
+27b;10;13 553-13 567 kHz;"Geräte zur
+Funkfrequenzkennzeichnung (RFID)";60 dBμA/m in 10 m;"Es gelten Anforderungen an die
+Übertragungsmaske und die
+Antennen für alle kombinierten
+Frequenzsegmente [8], [9].";;[[13553000, 13567000]];Quellen/AZ_vfg91_2025.pdf#page=10
+27c;10;13 553-13 567 kHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (ERP);;;[[13553000, 13567000]];Quellen/AZ_vfg91_2025.pdf#page=10
+28;11;26 957-27 283 kHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (ERP);;;[[26957000, 27283000]];Quellen/AZ_vfg91_2025.pdf#page=11
+29;11;26 990-27 000 kHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (ERP);"Arbeitszyklus: ≤ 0,1 %
+Für Modellsteuerungsgeräte [d]
+gelten keine Beschränkungen des
+Arbeitszyklus.";;[[26990000, 27000000]];Quellen/AZ_vfg91_2025.pdf#page=11
+30;11;27 040-27 050 kHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (ERP);"Arbeitszyklus: ≤ 0,1 %
+Für Modellsteuerungsgeräte [d]
+gelten keine Beschränkungen des
+Arbeitszyklus.";;[[27040000, 27050000]];Quellen/AZ_vfg91_2025.pdf#page=11
+31*;11;27 090-27 100 kHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (ERP);"Arbeitszyklus: ≤ 0,1 %
+Für Modellsteuerungsgeräte [d]
+gelten keine Beschränkungen des
+Arbeitszyklus.";;[[27090000, 27100000]];Quellen/AZ_vfg91_2025.pdf#page=11
+32;11;27 140-27 150 kHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (ERP);"Arbeitszyklus: ≤ 0,1 %
+Für Modellsteuerungsgeräte [d]
+gelten keine Beschränkungen des
+Arbeitszyklus.";;[[27140000, 27150000]];Quellen/AZ_vfg91_2025.pdf#page=11
+33;11;27 190-27 200 kHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (ERP);"Arbeitszyklus: ≤ 0,1 %
+Für Modellsteuerungsgeräte [d]
+gelten keine Beschränkungen des
+Arbeitszyklus.";;[[27190000, 27200000]];Quellen/AZ_vfg91_2025.pdf#page=11
+34;11;30-37,5 MHz;"Aktive medizinische
+Implantate";1 mW (ERP);Arbeitszyklus: ≤ 10 %;"Diese Nutzungsbedingungen gelten nur
+für medizinische Membranimplantate mit
+sehr kleiner Leistung zur
+Blutdruckmessung.";[[30000000, 37500000]];Quellen/AZ_vfg91_2025.pdf#page=11
+93;12;30-130 MHz;Funkortungsgeräte;"-36 dBm (ERP) außerhalb des
+Kernspinresonanz-Geräts (NMR).";;"Für geschlossene Kernspinresonanz-
+Anwendungen (NMR) [j].";[[30000000, 130000000]];Quellen/AZ_vfg91_2025.pdf#page=12
+35;12;40,66-40,7 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (ERP);;;[[40660000, 40700000]];Quellen/AZ_vfg91_2025.pdf#page=12
+36;12;87,5-108 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";50 nW (ERP);Bandbreite: ≤ 200 kHz;"Diese Nutzungsbedingungen gelten nur
+für Audiosender mit analoger
+Frequenzmodulation (FM).";[[87500000, 108000000]];Quellen/AZ_vfg91_2025.pdf#page=12
+37a;12;169,4-169,475 MHz;Technische Hörhilfen (ALD);500 mW (ERP);;;[[169400000, 169475000]];Quellen/AZ_vfg91_2025.pdf#page=12
+37c;12;169,4-169,475 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";500 mW (ERP);"Arbeitszyklus: ≤ 1,0 %
+Arbeitszyklus für Messgeräte [a]: ≤
+10 %";;[[169400000, 169475000]];Quellen/AZ_vfg91_2025.pdf#page=12
+38;12;169,4-169,4875 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (ERP);Arbeitszyklus: ≤ 0,1 %;;[[169400000, 169487500]];Quellen/AZ_vfg91_2025.pdf#page=12
+39a;12;"169,4875-169,5875
+MHz";Technische Hörhilfen (ALD);500 mW (ERP);;;[[169487500, 169587500]];Quellen/AZ_vfg91_2025.pdf#page=12
+39b;12;"169,4875-169,5875
+MHz";"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (ERP);"Arbeitszyklus: ≤ 0,001 %
+Zwischen 0.00 Uhr und 6.00 Uhr
+Ortszeit ist ein Arbeitszyklus von
+≤ 0,1 % zulässig.";;[[169487500, 169587500]];Quellen/AZ_vfg91_2025.pdf#page=12
+40;12;"169,5875-169,8125
+MHz";"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (ERP);Arbeitszyklus: ≤ 0,1 %;;[[169587500, 169812500]];Quellen/AZ_vfg91_2025.pdf#page=12
+82;13;173,965-216 MHz;Technische Hörhilfen (ALD);10 mW (ERP);"Auf Grundlage des
+Frequenzabstimmbereichs [5].
+Ein Schwellenwert von 35
+dBμV/m ist erforderlich, um den
+Schutz eines DAB-Empfängers in
+1,5 m Entfernung vom ALD-Gerät
+zu gewährleisten, vorbehaltlich
+der Messungen der DAB-
+Signalstärke in der Umgebung des
+ALD-Betriebsbereichs. Das ALD-
+Gerät sollte unter allen
+Umständen mit einem Abstand
+von mindestens 300 kHz zum
+Kanalrand eines belegten DAB-
+Kanals betrieben werden.
+Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";;[[173965000, 216000000]];Quellen/AZ_vfg91_2025.pdf#page=13
+41;13;401-402 MHz;"Aktive medizinische
+Implantate";25 μW (ERP);"Bandbreite: ≤ 100 kHz
+Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Alternativ, maximaler
+Arbeitszyklus: 0,1 %";"Diese Nutzungsbedingungen gelten nur
+für Systeme, die speziell konzipiert
+wurden für die Bereitstellung digitaler
+Kommunikationsdienste ohne Sprache
+zwischen aktiven implantierbaren
+medizinischen Geräten und/oder in und
+am menschlichen Körper getragenen
+Geräten, die individuelle nicht
+zeitkritische physiologische
+Patientendaten übertragen.";[[401000000, 402000000]];Quellen/AZ_vfg91_2025.pdf#page=13
+42;14;402-405 MHz;"Aktive medizinische
+Implantate";25 μW (ERP);"Bandbreite: ≤ 300 kHz
+Andere Frequenzzugangs- und
+Störungsminderungstechniken,
+einschließlich Bandbreiten über
+300 kHz, können eingesetzt
+werden, sofern die
+Betriebskompatibilität mit
+anderen Nutzern und
+insbesondere meteorologischen
+Funksonden gewährleistet wird
+[7].";;[[402000000, 405000000]];Quellen/AZ_vfg91_2025.pdf#page=14
+43;14;405-406 MHz;"Aktive medizinische
+Implantate";25 μW (ERP);"Bandbreite: ≤ 100 kHz
+Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Alternativ, maximaler
+Arbeitszyklus: 0,1 %";"Diese Nutzungsbedingungen gelten nur
+für Systeme, die speziell konzipiert
+wurden für die Bereitstellung digitaler
+Kommunikationsdienste ohne Sprache
+zwischen aktiven implantierbaren
+medizinischen Geräten und/oder in und
+am menschlichen Körper getragenen
+Geräten, die individuelle nicht
+zeitkritische physiologische
+Patientendaten übertragen.";[[405000000, 406000000]];Quellen/AZ_vfg91_2025.pdf#page=14
+86;14;430-440 MHz;"Geräte zur Erfassung medizinischer
+Daten";"-50 dBm/100 kHz (ERP) Leistungsdichte, aber
+eine gesamte abgestrahlte Leistungsdichte
+von höchstens -40 dBm/10 MHz (beide
+Grenzwerte sind außerhalb des Körpers des
+Patienten zu messen)";;"Die Nutzungsbedingungen gelten nur für
+Anwendungen der medizinischen
+Kapselendoskopie mit sehr geringer
+Leistung (ULP-WMCE) [h].";[[430000000, 440000000]];Quellen/AZ_vfg91_2025.pdf#page=14
+44a*;14;433,05-434,79 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";1 mW (ERP);;;[[433050000, 434790000]];Quellen/AZ_vfg91_2025.pdf#page=14
+44b*;14;433,05-434,79 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (ERP);Arbeitszyklus: ≤ 10 %;;[[433050000, 434790000]];Quellen/AZ_vfg91_2025.pdf#page=14
+45c*;14;434,04-434,79 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (ERP);"Arbeitszyklus ≤ 100 % bei einer
+Bandbreite ≤ 25 kHz";;[[434040000, 434790000]];Quellen/AZ_vfg91_2025.pdf#page=14
+83;15;446,0-446,2 MHz;PMR446;500 mW (ERP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";;[[446000000, 446200000]];Quellen/AZ_vfg91_2025.pdf#page=15
+94*;15;821,5-826 MHz;PMSE-Audiogeräte;"100 mW (EIRP) für am Körper getragene
+Geräte 20 mW (EIRP) für andere Geräte";;;[[821500000, 826000000]];Quellen/AZ_vfg91_2025.pdf#page=15
+95;15;826-832 MHz;PMSE-Audiogeräte;100 mW (EIRP);;;[[826000000, 832000000]];Quellen/AZ_vfg91_2025.pdf#page=15
+87;15;862-863 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";25 mW (ERP);"Arbeitszyklus: ≤ 0,1 % Bandbreite:
+≤ 350 kHz";;[[862000000, 863000000]];Quellen/AZ_vfg91_2025.pdf#page=15
+46a;15;863-865 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";25 mW (ERP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Alternativ, Arbeitszyklus:
+≤ 0,1 %";;[[863000000, 865000000]];Quellen/AZ_vfg91_2025.pdf#page=15
+46b;15;863-865 MHz;PMSE-Audiogeräte;10 mW (ERP);;"Diese Nutzungsbedingungen gelten nur
+für persönliche drahtlose Audiogeräte.";[[863000000, 865000000]];Quellen/AZ_vfg91_2025.pdf#page=15
+84;15;863-868 MHz;Breitband-Datenübertragungsgeräte;25 mW (ERP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Bandbreite: > 600 kHz und ≤ 1
+MHz
+Arbeitszyklus: ≤ 10 % für
+Netzzugangspunkte [g]
+Arbeitszyklus: ≤ 2,8 % in allen
+anderen Fällen";"Diese Nutzungsbedingungen gelten nur
+für Breitband-SRD in Datennetzen [g].";[[863000000, 868000000]];Quellen/AZ_vfg91_2025.pdf#page=15
+47;16;865-868 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";25 mW (ERP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Alternativ, Arbeitszyklus: ≤ 1 %";;[[865000000, 868000000]];Quellen/AZ_vfg91_2025.pdf#page=16
+47a;16;865-868 MHz [6];"Geräte zur
+Funkfrequenzkennzeichnung (RFID)";"Abfragesenderübertragungen mit 2 W (ERP)
+sind nur innerhalb der auf
+865,7 MHz, 866,3 MHz, 866,9 MHz und 867,5
+MHz zentrierten Kanäle gestattet.
+RFID-Abfragegeräte, die vor der Aufhebung
+der Entscheidung 2006/804/EG der
+Kommission in Verkehr gebracht werden,
+haben ‚Bestandsschutz‘, d. h. sie dürfen im
+Einklang mit den vor der Aufhebung
+geltenden Bestimmungen der Entscheidung
+2006/804/EG dauerhaft weiterverwendet
+werden.";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Bandbreite: ≤ 200 kHz";;[[865000000, 868000000]];Quellen/AZ_vfg91_2025.pdf#page=16
+47b;16;865-868 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";"500 mW (ERP)
+Übertragungen sind nur innerhalb der
+Frequenzbereiche 865,6-865,8 MHz, 866,2-
+866,4 MHz, 866,8-867,0 MHz und 867,4-867,6
+MHz gestattet.
+Adaptive Sendeleistungsregelung (APC)
+erforderlich. Alternativ sind andere
+Störungsminderungstechniken mit
+mindestens gleichwertigem Niveau der
+Frequenzkompatibilität zulässig.";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Bandbreite: ≤ 200 kHz
+Arbeitszyklus: ≤ 10 % für
+Netzzugangspunkte [g]
+Arbeitszyklus: ≤ 2,5 % in allen
+anderen Fällen";"Diese Nutzungsbedingungen gelten nur
+für Datennetze [g].";[[865000000, 868000000]];Quellen/AZ_vfg91_2025.pdf#page=16
+48;17;868-868,6 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";25 mW (ERP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Alternativ, Arbeitszyklus: ≤ 1 %";;[[868000000, 868600000]];Quellen/AZ_vfg91_2025.pdf#page=17
+49;17;868,6-868,7 MHz;Zuverlässige Alarmanlagen;10 mW (ERP);"Bandbreite: ≤ 25 kHz. Das gesamte
+Frequenzband kann auch als ein
+einziger Kanal genutzt werden.
+Arbeitszyklus: ≤ 1 %";;[[868600000, 868700000]];Quellen/AZ_vfg91_2025.pdf#page=17
+50;17;868,7-869,2 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";25 mW (ERP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Alternativ, Arbeitszyklus: ≤ 0,1 %";;[[868700000, 869200000]];Quellen/AZ_vfg91_2025.pdf#page=17
+51;17;869,2-869,25 MHz;Zuverlässige Alarmanlagen;10 mW (ERP);"Kanalabstand: 25 kHz
+Arbeitszyklus: ≤ 0,1 %";"Diese Nutzungsbedingungen gelten nur
+für Personenhilferufanlagen [b].";[[869200000, 869250000]];Quellen/AZ_vfg91_2025.pdf#page=17
+52;17;869,25-869,3 MHz;Zuverlässige Alarmanlagen;10 mW (ERP);"Bandbreite: ≤ 25 kHz
+Arbeitszyklus: ≤ 0,1 %";;[[869250000, 869300000]];Quellen/AZ_vfg91_2025.pdf#page=17
+53;17;869,3-869,4 MHz;Zuverlässige Alarmanlagen;10 mW (ERP);"Bandbreite: ≤ 25 kHz
+Arbeitszyklus: ≤ 1 %";;[[869300000, 869400000]];Quellen/AZ_vfg91_2025.pdf#page=17
+54;17;869,4-869,65 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";500 mW (ERP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Alternativ, Arbeitszyklus: ≤ 10 %";;[[869400000, 869650000]];Quellen/AZ_vfg91_2025.pdf#page=17
+55;17;869,65-869,7 MHz;Zuverlässige Alarmanlagen;25 mW (ERP);"Bandbreite: ≤ 25 kHz
+Arbeitszyklus: ≤ 10 %";;[[869650000, 869700000]];Quellen/AZ_vfg91_2025.pdf#page=17
+56a;18;869,7-870 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";5 mW (ERP);;;[[869700000, 870000000]];Quellen/AZ_vfg91_2025.pdf#page=18
+56b;18;869,7-870 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";25 mW (ERP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Alternativ, Arbeitszyklus: ≤ 1 %";;[[869700000, 870000000]];Quellen/AZ_vfg91_2025.pdf#page=18
+96*;18;1 785-1 804,8 MHz;PMSE-Audiogeräte;"50 mW (EIRP) für am Körper getragene
+Geräte oder Geräte mit
+Frequenzscanverfahren (SSP).
+20 mW (EIRP) für andere Geräte.";;;[[1785000000, 1804800000]];Quellen/AZ_vfg91_2025.pdf#page=18
+57a;18;2 400-2 483,5 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (EIRP);;;[[2400000000, 2483500000]];Quellen/AZ_vfg91_2025.pdf#page=18
+57b;18;2 400-2 483,5 MHz;Funkortungsgeräte;25 mW (EIRP);;;[[2400000000, 2483500000]];Quellen/AZ_vfg91_2025.pdf#page=18
+57c*;18;2 400-2 483,5 MHz;Breitband-Datenübertragungsgeräte;"100 mW (EIRP) und Leistungsdichte von 100
+mW/100 kHz (EIRP) bei
+Frequenzsprungmodulation
+Leistungsdichte von 10 mW/MHz (EIRP) bei
+anderen Modulationsarten";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";;[[2400000000, 2483500000]];Quellen/AZ_vfg91_2025.pdf#page=18
+58*;18;2 446-2 454 MHz;"Geräte zur
+Funkfrequenzkennzeichnung (RFID)";500 mW (EIRP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";;[[2446000000, 2454000000]];Quellen/AZ_vfg91_2025.pdf#page=18
+59;19;2 483,5-2 500 MHz;"Aktive medizinische
+Implantate";10 mW (EIRP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Bandbreite: ≤ 1 MHz. Das gesamte
+Frequenzband kann auch
+dynamisch als ein einziger Kanal
+genutzt werden, um die
+Kommunikationsvorbindung
+aufrechtzuerhalten.
+Arbeitszyklus: ≤ 10 % für
+Peripheriegeräte";"Periphere Zentraleinheiten sind nur zur
+Verwendung in Gebäuden bestimmt.";[[2483500000, 2500000000]];Quellen/AZ_vfg91_2025.pdf#page=19
+59a;19;2 483,5-2 500 MHz;"Geräte zur Erfassung medizinischer
+Daten";1 mW (EIRP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Bandbreite: ≤ 3 MHz
+Arbeitszyklus: ≤ 10 %";"Die Nutzungsbedingungen gelten nur für
+körpernahe medizinische
+Funknetzsysteme (MBANS) [f] für die
+Verwendung in den Innenräumen von
+Gesundheitseinrichtungen.";[[2483500000, 2500000000]];Quellen/AZ_vfg91_2025.pdf#page=19
+59b;19;2 483,5-2 500 MHz;"Geräte zur Erfassung medizinischer
+Daten";10 mW (EIRP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Bandbreite: ≤ 3 MHz
+Arbeitszyklus: ≤ 2 %";"Die Nutzungsbedingungen gelten nur für
+körpernahe medizinische
+Funknetzsysteme (MBANS) [f] für die
+Verwendung in den Innenräumen der
+Patientenwohnung.";[[2483500000, 2500000000]];Quellen/AZ_vfg91_2025.pdf#page=19
+60;19;4 500-7 000 MHz;Funkortungsgeräte;24 dBm (EIRP) [3];"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für Radar zur Tankfüllstandsondierung
+[c].";[[4500000000, 7000000000]];Quellen/AZ_vfg91_2025.pdf#page=19
+61;19;5 725-5 875 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";25 mW (EIRP);;;[[5725000000, 5875000000]];Quellen/AZ_vfg91_2025.pdf#page=19
+62;20;5 795-5 815 MHz;"Verkehrs- und
+Verkehrstelematikgeräte";2 W (EIRP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für Straßenmautanwendungen,
+intelligente Fahrtenschreiber,
+Anwendungen für Abmessungen und
+Gewichte [i].";[[5795000000, 5815000000]];Quellen/AZ_vfg91_2025.pdf#page=20
+88;20;5 855-5 865 MHz;"Verkehrs- und
+Verkehrstelematikgeräte";"33 dBm (EIRP), 23 dBm/ MHz (EIRP)
+Leistungsdichte und Sendeleistungsregelung
+(TPC), die die Gesamtleistung vom
+Höchstwert auf 3 dBm (EIRP) verringern
+kann";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für die Kommunikation von Fahrzeug zu
+Fahrzeug sowie vom Fahrzeug zur
+Infrastruktur und von der Infrastruktur
+zum Fahrzeug.";[[5855000000, 5865000000]];Quellen/AZ_vfg91_2025.pdf#page=20
+89;20;5 865-5 875 MHz;"Verkehrs- und
+Verkehrstelematikgeräte";"33 dBm (EIRP), 23 dBm/ MHz (EIRP)
+Leistungsdichte und Sendeleistungsregelung
+(TPC), die die Gesamtleistung vom
+Höchstwert auf 3 dBm (EIRP) verringern
+kann";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für die Kommunikation von Fahrzeug zu
+Fahrzeug sowie vom Fahrzeug zur
+Infrastruktur und von der Infrastruktur
+zum Fahrzeug.";[[5865000000, 5875000000]];Quellen/AZ_vfg91_2025.pdf#page=20
+63;20;6 000-8 500 MHz;Funkortungsgeräte;"7 dBm/50 MHz Spitzenwert (EIRP) und -33
+dBm/MHz Mittelwert (EIRP)";"Es gelten Anforderungen an die
+automatische
+Sendeleistungsregelung und
+Antennenanforderungen sowie
+Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7], [8], [10].";"Diese Nutzungsbedingungen gelten nur
+für Radar zur Füllstandsondierung. Es
+gelten Sperrzonen um
+Radioastronomiestationen.";[[6000000000, 8500000000]];Quellen/AZ_vfg91_2025.pdf#page=20
+64;20;8 500-10 600 MHz;Funkortungsgeräte;30 dBm (EIRP) [3];"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für Radar zur Tankfüllstandsondierung
+[c].";[[8500000000, 10600000000]];Quellen/AZ_vfg91_2025.pdf#page=20
+65;20;17,1-17,3 GHz;Funkortungsgeräte;26 dBm (EIRP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für bodengestützte SAR-Systeme [k].";[[17100000000, 17300000000]];Quellen/AZ_vfg91_2025.pdf#page=20
+66;20;24,05-24,075 GHz;"Verkehrs- und
+Verkehrstelematikgeräte";100 mW (EIRP);;;[[24050000000, 24075000000]];Quellen/AZ_vfg91_2025.pdf#page=20
+67;21;24,05-26,5 GHz;Funkortungsgeräte;"26 dBm/50 MHz Spitzenwert (EIRP) und -14
+dBm/MHz Mittelwert (EIRP)";"Es gelten Anforderungen an die
+automatische
+Sendeleistungsregelung und
+Antennenanforderungen sowie
+Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7], [8], [10].";"Diese Nutzungsbedingungen gelten nur
+für Radar zur Füllstandsondierung. Es
+gelten Sperrzonen um
+Radioastronomiestationen.";[[24050000000, 26500000000]];Quellen/AZ_vfg91_2025.pdf#page=21
+68;21;24,05-27 GHz;Funkortungsgeräte;43 dBm (EIRP) [3];"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für Radar zur Tankfüllstandsondierung
+[c].";[[24050000000, 27000000000]];Quellen/AZ_vfg91_2025.pdf#page=21
+69a;21;24,075-24,15 GHz;"Verkehrs- und
+Verkehrstelematikgeräte";100 mW (EIRP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für bodengestütztes Fahrzeugradar.";[[24075000000, 24150000000]];Quellen/AZ_vfg91_2025.pdf#page=21
+69b;21;24,075-24,15 GHz;"Verkehrs- und
+Verkehrstelematikgeräte";0,1 mW (EIRP);;;[[24075000000, 24150000000]];Quellen/AZ_vfg91_2025.pdf#page=21
+70a*;21;24,15-24,25 GHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (EIRP);;;[[24150000000, 24250000000]];Quellen/AZ_vfg91_2025.pdf#page=21
+70b;21;24,15-24,25 GHz;"Verkehrs- und
+Verkehrstelematikgeräte";100 mW (EIRP);;;[[24150000000, 24250000000]];Quellen/AZ_vfg91_2025.pdf#page=21
+74a;21;57-64 GHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";"100 mW (EIRP) und maximale Sendeleistung
+von 10 dBm";;;[[57000000000, 64000000000]];Quellen/AZ_vfg91_2025.pdf#page=21
+74b;21;57-64 GHz;Funkortungsgeräte;43 dBm (EIRP) [3];"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für Radar zur Tankfüllstandsondierung
+[c].";[[57000000000, 64000000000]];Quellen/AZ_vfg91_2025.pdf#page=21
+74c;22;57-64 GHz;Funkortungsgeräte;"35 dBm/50 MHz Spitzenwert (EIRP) und -2
+dBm/MHz Mittelwert (EIRP)";"Es gelten Anforderungen an die
+automatische
+Sendeleistungsregelung und
+Antennenanforderungen sowie
+Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7], [8], [10].";"Diese Nutzungsbedingungen gelten nur
+für Radar zur Füllstandsondierung.";[[57000000000, 64000000000]];Quellen/AZ_vfg91_2025.pdf#page=22
+75;22;57-71 GHz;Breitband-Datenübertragungsgeräte;"40 dBm (EIRP) und 23 dBm/ MHz (EIRP)
+Leistungsdichte";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Keine ortsfesten Anlagen im
+Außenbereich.";[[57000000000, 71000000000]];Quellen/AZ_vfg91_2025.pdf#page=22
+75a;22;57-71 GHz;Breitband-Datenübertragungsgeräte;"40 dBm (EIRP), 23 dBm/ MHz (EIRP)
+Leistungsdichte und eine maximale
+Sendeleistung von 27 dBm an dem bzw. den
+Antennenanschlüssen";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";;[[57000000000, 71000000000]];Quellen/AZ_vfg91_2025.pdf#page=22
+75b;22;57-71 GHz;Breitband-Datenübertragungsgeräte;"55 dBm (EIRP), 38 dBm/ MHz (EIRP)
+Leistungsdichte und ein
+Sendeantennengewinn von ≥ 30 dBi";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für ortsfeste Anlagen im Außenbereich.";[[57000000000, 71000000000]];Quellen/AZ_vfg91_2025.pdf#page=22
+76*;22;61-61,5 GHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (EIRP);;;[[61000000000, 61500000000]];Quellen/AZ_vfg91_2025.pdf#page=22
+77;22;63,72-65,88 GHz;"Verkehrs- und
+Verkehrstelematikgeräte";40 dBm (EIRP);"Verkehrs- und
+Verkehrstelematikgeräte, die vor
+dem 1. Januar 2020 in Verkehr
+gebracht wurden, haben
+‚Bestandsschutz‘, d. h. sie dürfen
+weiterhin den bisherigen
+Frequenzbereich 63-64 GHz
+nutzen, ansonsten gelten die
+gleichen Bedingungen.";"Diese Nutzungsbedingungen gelten nur
+für die Kommunikation von Fahrzeug zu
+Fahrzeug sowie vom Fahrzeug zur
+Infrastruktur und von der Infrastruktur
+zum Fahrzeug.";[[63720000000, 65880000000]];Quellen/AZ_vfg91_2025.pdf#page=22
+97;22;69,8-79,9 GHz;Funkortungsgeräte;7 dBm (EIRP);;"Diese Nutzungsbedingungen gelten für
+Sicherheitsscanner [l] in Innenräumen.";[[69800000000, 79900000000]];Quellen/AZ_vfg91_2025.pdf#page=22
+78a;23;75-85 GHz;Funkortungsgeräte;"34 dBm/50 MHz Spitzenwert (EIRP) und -3
+dBm/MHz Mittelwert (EIRP)";"Es gelten Anforderungen an die
+automatische
+Sendeleistungsregelung und
+Antennenanforderungen sowie
+Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7], [8], [10].";"Diese Nutzungsbedingungen gelten nur
+für Radar zur Füllstandsondierung.
+Es gelten Sperrzonen um
+Radioastronomiestationen.";[[75000000000, 85000000000]];Quellen/AZ_vfg91_2025.pdf#page=23
+78b;23;75-85 GHz;Funkortungsgeräte;43 dBm (EIRP) [3];"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für Radar zur Tankfüllstandsondierung
+[c].";[[75000000000, 85000000000]];Quellen/AZ_vfg91_2025.pdf#page=23
+79a*;23;76-77 GHz;"Verkehrs- und
+Verkehrstelematikgeräte";"55 dBm Spitzenwert (EIRP) und 50 dBm
+Mittelwert (EIRP) und 23,5 dBm Mittelwert
+(EIRP) für gepulste Radare";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Ortsfeste
+Verkehrsinfrastrukturradare
+müssen im Scanbetrieb arbeiten,
+sodass sie die Beleuchtungszeit
+begrenzen und eine
+Mindeststummzeit aufweisen, um
+die Koexistenz mit Kfz-
+Radarsystemen zu gewährleisten.";"Diese Nutzungsbedingungen gelten nur
+für bodengestützte Fahrzeug- und
+Infrastruktursysteme.";[[76000000000, 77000000000]];Quellen/AZ_vfg91_2025.pdf#page=23
+79b;23;76-77 GHz;"Verkehrs- und
+Verkehrstelematikgeräte";"30 dBm Spitzenwert (EIRP) und
+3 dBm/MHz (EIRP) durchschnittliche
+Leistungsdichte";Arbeitszyklus: ≤ 56 %/s;"Diese Nutzungsbedingungen gelten nur
+für Systeme zur Hinderniserkennung zur
+Verwendung in Drehflüglern [4].
+Es gelten Sperrzonen um
+Radioastronomiestationen.";[[76000000000, 77000000000]];Quellen/AZ_vfg91_2025.pdf#page=23
+98;23;76-77 GHz;Funkortungsgeräte;"48 dBm (EIRP) Mittelwert
+und 18 dBm/MHz (EIRP)
+mittlere Leistungsdichte";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Diese Nutzungsbedingungen gelten nur
+für bodengestützte SAR-Systeme [k].
+Es gelten Sperrzonen um
+Radioastronomiestationen.";[[76000000000, 77000000000]];Quellen/AZ_vfg91_2025.pdf#page=23
+99;24;76,5-80,5 GHz;Funkortungsgeräte;19 dBm Spitzenwert (EIRP);"Eine Außerbanddämpfung von
+mindestens 23 dB gegenüber dem
+maximal zulässigen Spitzenwert
+(EIRP) ist erforderlich.";"Diese Nutzungsbedingungen gelten nur
+für Sicherheitsscanner [l] in Innenräumen.";[[76500000000, 80500000000]];Quellen/AZ_vfg91_2025.pdf#page=24
+80a;24;122-122,25 GHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";"10 dBm/250 MHz (EIRP) und
+-48 dBm/MHz bei 30° Höhenwinkel";;;[[122000000000, 122250000000]];Quellen/AZ_vfg91_2025.pdf#page=24
+80b;24;122,25-123 GHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (EIRP);;;[[122250000000, 123000000000]];Quellen/AZ_vfg91_2025.pdf#page=24
+81;24;244-246 GHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (EIRP);;;[[244000000000, 246000000000]];Quellen/AZ_vfg91_2025.pdf#page=24
+D(I);25;8,3-9 kHz;Technische Hörhilfen (ALD);"120 dBμA/m maximale magnetische
+Feldstärke in 10m Entfernung";;"Für induktive Hörsysteme zur
+Unterstützung von Hörgeschädigten
+muss die Antennengröße kleiner als 1/20
+der verwendeten Wellenlänge sein. Die
+Antennengröße wird durch den Abstand
+zwischen den beiden Punkten der
+Antenne beschrieben, welche den
+größten Abstand zwischen sich haben
+(z.B. bei einer rechteckigen Antenne die
+größte Diagonale; bei einer kreisförmigen
+Antenne der Durchmesser).";[[8300, 9000]];Quellen/AZ_vfg91_2025.pdf#page=25
+D1;25;8,3-59,750 kHz;Induktive Geräte;"82 dBμA/m in 10 m für 8,3-9 kHz
+72 dBμA/m in 10 m für 9-59,75 kHz";;;[[8300, 59750]];Quellen/AZ_vfg91_2025.pdf#page=25
+D90;26;8,3 – 148 kHz;Funkortungsgeräte;"46 dBμA/m in 10 m Entfernung bei einem
+Bezugswert von 100 Hz, außerhalb des
+Kernspinresonanz-Geräts (NMR).
+Abnahme der magnetischen Feldstärke um
+10 dB/ Dekade oberhalb von 100 Hz. Die
+maximal zulässige magnetische Feldstärke
+nimmt von 46 dBụA/m in 10 m Entfernung
+außerhalb des Kernspinresonanz-Geräts
+(NMR) ausgehend von einem Bezugswert
+von 100 Hz um 10 dB/Dekade ab. Auf diese
+Weise ergeben sich z.B. für die Grenzen des
+Frequenzbereichs maximale Werte für die
+magnetische Feldstärke von 26,8 dBuA/m
+(bei 8,3 kHz) bzw. 14,3 dBụA/m (bei 148 kHz).
+Aussendungen oder Abstrahlungen
+unterhalb von 8,3 kHz sind keine
+Frequenznutzung im Sinne des TKGs und
+bedürfen daher keiner Frequenzzuteilung.";;"Für geschlossene Kernspinresonanz-
+Anwendungen (NMR) [j].";[[8300, 148000]];Quellen/AZ_vfg91_2025.pdf#page=26
+D17;26;400-600 kHz;"Geräte zur
+Funkfrequenzkennzeichnung (RFID)";-8 dΒμΑ/m in 10 m;;-;[[400000, 600000]];Quellen/AZ_vfg91_2025.pdf#page=26
+D31;26;27 090-27 100 kHz;"Funkanwendungen der Eisenbahnen
+(zusätzliche Nutzung zu Geräten mit
+geringer Reichweite für nicht näher
+spezifizierte Anwendungen)";10 mW (ERP);;-;[[27090000, 27100000]];Quellen/AZ_vfg91_2025.pdf#page=26
+D(II);27;174-230 MHz;Technische Hörhilfen (ALD);50 mW (ERP);"Die einzelnen Frequenznutzer
+sind verpflichtet, die jeweils im
+Einzelfall notwendige
+Abstimmung über den örtlichen
+Frequenzeinsatz durchzuführen.";"Frequenznutzungen von drahtlosen
+Anbindungen von Hörhilfen dürfen keine
+Störungen bei Anwendungen primärer
+Funkdienste verursachen und genießen
+keinen Schutz vor Beeinträchtigungen
+durch Anwendungen primärer
+Funkdienste.
+Frequenznutzungen von drahtlosen
+Anbindungen von Hörhilfen genießen
+keinen Schutz vor Störungen gegenüber
+anderen Frequenznutzern drahtloser
+Anbindungen von Hörhilfen am gleichen
+Einsatzort.";[[174000000, 230000000]];Quellen/AZ_vfg91_2025.pdf#page=27
+"D44a
+D44b
+D45c";27;433,05-434,79 MHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";10 mW (ERP);;-;[[433050000, 434790000]];Quellen/AZ_vfg91_2025.pdf#page=27
+D94;27;823-826 MHz;PMSE-Audiogeräte;"100 mW (EIRP) für am Körper getragene
+Geräte 82 mW (EIRP) für andere Geräte";;-;[[823000000, 826000000]];Quellen/AZ_vfg91_2025.pdf#page=27
+D96;27;1 785-1 805 MHz;PMSE-Audiogeräte;"82 mW (EIRP)
+.";;-;[[1785000000, 1805000000]];Quellen/AZ_vfg91_2025.pdf#page=27
+D57c;27;2 400-2 483,5 MHz;WLAN;"100 mW (EIRP) und Leistungsdichte von 100
+mW/100 kHz (EIRP) bei
+Frequenzsprungmodulation
+Leistungsdichte von 10 mW/MHz (EIRP) bei
+anderen Modulationsarten";"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].";"Aussendungen, die absichtlich
+bestimmungsgemäße WLAN - Nutzungen
+stören oder verhindern, wie z.B.
+Aussendungen von Funksignalen
+und/oder Datenpaketen, die die
+Abmeldung oder Beeinflussung von
+WLAN- Verbindungen anderer Nutzer
+gegen deren Willen zum Ziel haben, sind
+nicht gestattet.";[[2400000000, 2483500000]];Quellen/AZ_vfg91_2025.pdf#page=27
+D58;28;2 446-2 454 MHz;"Geräte zur
+Funkfrequenzkennzeichnung (RFID)";>500 mW bis 4 W (EIRP);"Es gelten Anforderungen an
+Frequenzzugangs- und
+Störungsminderungstechniken
+[7].
+Relative Frequenzbelegungsdauer
+(duty cycle) <=15% in jeder
+Periode von 200 ms.
+Frequency Hopping (FHSS)";"Strahlungsleistungen > 500 mW EIRP sind
+nur bei Nutzung innerhalb geschlossener
+Gebäude gestattet. Die Feldstärke,
+gemessen in 10 m Abstand vom Gebäude,
+darf nicht höher sein als die von einem
+500 mW-Signal im Freien erzeugte
+Feldstärke in gleicher Messentfernung.
+Werden mehrere RFID-Anwendungen
+innerhalb eines Gebäudes von
+verschiedenen Nutzern betrieben, gilt
+diese Bedingung an den Grenzen der
+jeweiligen Betriebsräume.";[[2446000000, 2454000000]];Quellen/AZ_vfg91_2025.pdf#page=28
+D(III);28;9,2-9,5 GHz;Funkortungsgeräte;25 mW (EIRP);-;"für Funkbewegungsmelder kleiner
+Leistung, Tank-Radar (Tank Level Probing
+Radar, TLPR) und bodengestützte Radare
+mit synthetischer Apertur (Ground Based
+Synthetic Aperture Radar, GBSAR)";[[9200000000, 9500000000]];Quellen/AZ_vfg91_2025.pdf#page=28
+D(IV);28;10,5-10,6 GHz;Funkortungsgeräte;500 mW (EIRP);-;"für Funkbewegungsmelder kleiner
+Leistung, Tank-Radar (Tank Level Probing
+Radar, TLPR) und bodengestützte Radare
+mit synthetischer Apertur (Ground Based
+Synthetic Aperture Radar, GBSAR)";[[10500000000, 10600000000]];Quellen/AZ_vfg91_2025.pdf#page=28
+D(V);28;13,4-14 GHz;Funkortungsgeräte;25 mW (EIRP);-;"für Funkbewegungsmelder kleiner
+Leistung, Tank-Radar (Tank Level Probing
+Radar, TLPR) und bodengestützte Radare
+mit synthetischer Apertur (Ground Based
+Synthetic Aperture Radar, GBSAR)";[[13400000000, 14000000000]];Quellen/AZ_vfg91_2025.pdf#page=28
+D(VI);28;24,00-24,25 GHz;Funkortungsgeräte;100 mW (EIRP);-;"für Funkbewegungsmelder kleiner
+Leistung, Tank-Radar (Tank Level Probing
+Radar, TLPR) und bodengestützte Radare
+mit synthetischer Apertur (Ground Based
+Synthetic Aperture Radar, GBSAR)";[[24000000000, 24250000000]];Quellen/AZ_vfg91_2025.pdf#page=28
+D70a;28;24,00-24,25 GHz;"Geräte mit geringer Reichweite für
+nicht näher spezifizierte
+Anwendungen";100 mW (EIRP);;;[[24000000000, 24250000000]];Quellen/AZ_vfg91_2025.pdf#page=28
+D76;29;61-61,5 GHz;"Funkortungsgeräte (zusätzliche
+Nutzung zu Geräten mit geringer
+Reichweite für nicht näher
+spezifizierte Anwendungen)";100 mW (EIRP);;;[[61000000000, 61500000000]];Quellen/AZ_vfg91_2025.pdf#page=29
+D79a;29;76-77 GHz;"Funkanwendungen der Eisenbahnen
+(zusätzliche Nutzung zu Verkehrs-
+und Verkehrstelematikgeräten)";"55 dBm Spitzenwert (EIRP) und 50 dBm
+Mittelwert (EIRP) und 23,5 dBm Mittelwert
+(EIRP) für gepulste Radare";;;[[76000000000, 77000000000]];Quellen/AZ_vfg91_2025.pdf#page=29
+D(VII);29;122-123 GHz;Funkortungsgeräte;100 mW (EIRP);-;"für Funkbewegungsmelder kleiner
+Leistung, Tank-Radar (Tank Level Probing
+Radar, TLPR) und bodengestützte Radare
+mit synthetischer Apertur (Ground Based
+Synthetic Aperture Radar, GBSAR)";[[122000000000, 123000000000]];Quellen/AZ_vfg91_2025.pdf#page=29
+79b;30;76 - 77;"Effelsberg
+50°31""32"" N,
+06°53'00"" O,
+369m über NN";< 3m;Keine Sperrzone;;[];Quellen/AZ_vfg91_2025.pdf#page=30

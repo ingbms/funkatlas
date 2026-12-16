@@ -1,0 +1,348 @@
+[
+  {
+    "file": "AFuV.html",
+    "url": "https://www.gesetze-im-internet.de/afuv_2005/anlage_1.html",
+    "bytes": 59975,
+    "sha256": "6a5a4f87e87fd1e4866ca0c0b6906db965496de1389b09431185a848f8c2a05a",
+    "status": "OK"
+  },
+  {
+    "file": "EMF.html",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/EMF/start.html",
+    "bytes": 135875,
+    "sha256": "749aca8039d066191f31a94bf6d92139983c9026268960ffa891e1c0d82a9351",
+    "status": "OK"
+  },
+  {
+    "file": "Verwaltungsvorschriften.html",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Grundlagen/Verwaltungsvorschriften/start.html",
+    "bytes": 66592,
+    "sha256": "d434fc2e3533351b73479ddee9a3cd9f5aa94542e6e9249d15b96d90b44f3124",
+    "status": "OK"
+  },
+  {
+    "file": "Allgemeinzuteilungen.html",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/start.html",
+    "bytes": 97004,
+    "sha256": "553be549e94fc5a9fa60620ff3ef625591fdfa918bc4aceb0fe83bd884583fdf",
+    "status": "OK"
+  },
+  {
+    "file": "AZ_vfg11_2025.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/vfg11_2025.pdf?__blob=publicationFile&v=3",
+    "bytes": 249795,
+    "sha256": "391fa06c446ea5a209da81979504501c6fb9b58eeae80cab64ad0b8f208f8b2c",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für die Nutzung durch Ultrabreitband Anwendungen (UWB) (Vfg.11/2025) (pdf / 244 KB)"
+  },
+  {
+    "file": "AZ_vfg22_2017.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Ortung/vfg22_2017.pdf?__blob=publicationFile&v=2",
+    "bytes": 65904,
+    "sha256": "829f8e6a1cdd5eb2215d9bda79dc9f8210029a4b1d62e32082b505f49a16ea69",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für Funkanwendungen geringer Reichweite für Bodenradaranwendungen; „Ground Probing Radar (GPR)“ (Vfg. 22/2017) (pdf / 64 KB)"
+  },
+  {
+    "file": "AZ_vfg126_2023.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Ortung/vfg126_2023.pdf?__blob=publicationFile&v=3",
+    "bytes": 14057,
+    "sha256": "69977c28b6b39c085fe3cbf03fd98de22e4e7eb452681369ec3047e0b3441dac",
+    "status": "OK",
+    "title": "Allgemeinzuteilung einer Frequenz zur Ortung verschütteter Lebewesen (Vfg. 126/2023) (pdf / 14 KB)"
+  },
+  {
+    "file": "AZ_vfg96_2021.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Ortung/vfg96_2021.pdf?__blob=publicationFile&v=3",
+    "bytes": 39990,
+    "sha256": "63e48dab14de8c0566bb51a87273a9f0c7df70cd9feb92420596a920173c55ce",
+    "status": "OK",
+    "title": "Allgemeinzuteilung der Frequenz 155,45 MHz für die Übertragung von Positionsdaten von Jagd-, Rettungs- und Spürhunden (Vfg. 96/2021) (pdf / 39 KB)"
+  },
+  {
+    "file": "AZ_vfg91_2025.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/vfg91_2025.pdf?__blob=publicationFile&v=3",
+    "bytes": 408100,
+    "sha256": "78155c01308262d9c47e7f29f9756fcbd1d9f36a80f0cb37c33bf7f7ade2e8f2",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen zur Nutzung durch Geräte geringer Reichweite (SRD) (Vfg. 91/2025) (pdf / 399 KB)"
+  },
+  {
+    "file": "AZ_vfg12_2017.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Ortung/vfg12_2017.pdf?__blob=publicationFile&v=2",
+    "bytes": 94335,
+    "sha256": "afe14a960008b013fabc4a095799d0ed1529193d336a5ac1b4a703adc0d2018d",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen in den Frequenzbereichen 2900 – 3100 MHz und 9200 – 9500 MHz für Radaranlagen des Navigationsfunkdienstes / Seenavigationsfunkdienstes für Navigationszwecke auf Schiffen und zur Navigationshilfe auf Schifffahrtszeichen (Vfg. 12/2017) (pdf / 92 KB)"
+  },
+  {
+    "file": "AZ_vfg34_2017.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg34_2017.pdf?__blob=publicationFile&v=2",
+    "bytes": 26523,
+    "sha256": "9b97161f4cdd633f4540ac6dd125492de1b1789f90b83f2f89b2aab340cdf509",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen im Frequenzbereich 5755 MHz – 5875 MHz für gewerblich öffentliche Funkanwendungen für breitbandige ortsfeste Verteilsysteme; Broadband Fixed Wireless Access (BFWA) (Vfg. 34/2017) (pdf / 26 KB)"
+  },
+  {
+    "file": "AZ_vfg125_2023.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Ortung/vfg125_2023.pdf?__blob=publicationFile&v=3",
+    "bytes": 13733,
+    "sha256": "feb99311223ff13b50e86b80340a44c7d0b1577c90c3065e4d7f15dbd36e9239",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen zur Radiomarkierung von Tieren (Vfg. 125/2023) (pdf / 13 KB)"
+  },
+  {
+    "file": "AZ_vfg37_2026.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Mikrofone/vfg37_2026.pdf?__blob=publicationFile&v=3",
+    "bytes": 123261,
+    "sha256": "f95db3f16ca71c9a6014733b43d890803132744b42872977c72f9457fbe91da4",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für Funkmikrofone (Vfg. 37/2026) (pdf / 120 KB)"
+  },
+  {
+    "file": "AZ_vfg90_2026.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Ortung/vfg90_2026.pdf?__blob=publicationFile&v=5",
+    "bytes": 395108,
+    "sha256": "e0f30cb545be284c0d362bbe42e301c33fc44a2a53a8a3b7a965a5a4edd5ccb5",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für Funkortungssysteme im Frequenzbereich 116 – 260 GHz (Vfg. 90/2026) (pdf / 386 KB)"
+  },
+  {
+    "file": "AZ_vfg21_2021.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg21_2021.pdf?__blob=publicationFile&v=2",
+    "bytes": 154946,
+    "sha256": "92a269eb0e0223b56682be732b5e0aa2580572e855aca16c51cbfd4455083738",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für den CB-Funk (Vfg. 21/2021) (pdf / 151 KB)"
+  },
+  {
+    "file": "AZ_vfg45_2025.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg45_2025.pdf?__blob=publicationFile&v=11",
+    "bytes": 73685,
+    "sha256": "412079fa7fe77a9d73db40a4791988fcff89e2ecaa7390bb5268e7e13c00cbd1",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen im Frequenzbereich 149,01875 MHz - 149,11875 MHz für die Sprachkommunikation mit Handsprechfunkgeräten, korrigiert durch Mitt. 193/2025 (Vfg. 45/2025) (pdf / 72 KB)"
+  },
+  {
+    "file": "AZ_vfg147_2018.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg147_2018.pdf?__blob=publicationFile&v=3",
+    "bytes": 105576,
+    "sha256": "4f5755d1e4f0ebca42286143a6f0188da062b5b1ff876fd7ae187bd3aacf40a1",
+    "status": "OK",
+    "title": "Allgemeinzuteilung für die Frequenznutzung durch das Luftfahrtpersonal für Funkanwendungen des zivilen mobilen Flug- und Flugnavigationsfunks in Luftfahrzeugen (Vfg. 147/2018) (pdf / 103 KB)"
+  },
+  {
+    "file": "AZ_vfg52_2023.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg52_2023.pdf?__blob=publicationFile&v=2",
+    "bytes": 163038,
+    "sha256": "415033ae5f916e87e6dcd6a84b086376d1529437dd815f4fbdc43fdfaebe5d76",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für mobile Funkanwendungen des See- und Binnenschifffahrtsfunks (Vfg. 52/2023) (pdf / 159 KB)"
+  },
+  {
+    "file": "AZ_vfg102_2024.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg102_2024.pdf?__blob=publicationFile&v=3",
+    "bytes": 100568,
+    "sha256": "b26fbbd723e22ee91bf1db717d9563c5e13e75df1d2e44354ea8b53e42e16b9a",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für die Nutzung durch schnurlose Telekommunikationsanlagen des Systems DECT (Vfg. 102/2024) (pdf / 98 KB)"
+  },
+  {
+    "file": "AZ_vfg1_2026.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg1_2026.pdf?__blob=publicationFile&v=3",
+    "bytes": 163005,
+    "sha256": "6c5ab518257f6360560a50bc9fa4cba89d03bc04a0ac3a404e3de6bf2663949d",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen zur Nutzung von Mobilfunkdiensten an Bord von Flugzeugen (MCA-Dienste) (Vfg. 1/2026) (pdf / 159 KB)"
+  },
+  {
+    "file": "AZ_vfg51_2023.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg51_2023.pdf?__blob=publicationFile&v=2",
+    "bytes": 70313,
+    "sha256": "0b263f5e7aa837d28c10aecfc1f2da0a967d49b3337225edeea42c2a4897e6cd",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für Funkanwendungen durch autonome Seefunkgeräte (Autonomous Maritime Radio Devices – AMRD) (Vfg. 51/2023) (pdf / 69 KB)"
+  },
+  {
+    "file": "AZ_vfg2_2026.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg2_2026.pdf?__blob=publicationFile&v=3",
+    "bytes": 145688,
+    "sha256": "e8a0798f7d19112c1b92a14457e745adc51666764bdc6233eda2d6363c5dc75e",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen zur Nutzung von Mobilfunkdiensten an Bord von Schiffen (MCV-Dienste) (Vfg. 2/2026) (pdf / 142 KB)"
+  },
+  {
+    "file": "AZ_vfg50_2025.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg50_2025.pdf?__blob=publicationFile&v=5",
+    "bytes": 98654,
+    "sha256": "e5f67568e005bce8a0de4e1d6995d2213d788b5ecf4e6a818d93193f0d6feadd",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für betriebsinterne Funkanwendungen für Sprach- und Datenkommunikation in Groß- und Einzelhandelsunternehmungen unterschiedlicher Art (z.B. Verbrauchermärkte, Baumärkte) sowie Logistikzentren (Vfg. 50/2025) (pdf / 96 KB)"
+  },
+  {
+    "file": "AZ_vfg136_2022.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg136_2022.pdf?__blob=publicationFile&v=2",
+    "bytes": 393385,
+    "sha256": "38c07015451b7ed4883e365e7b896bae83570215f46e28e03663ff10adb4b341",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen in den Bereichen 5150 MHz - 5250 MHz, 5250 - 5350 MHz und 5470 MHz - 5725 MHz für drahtlose Zugangssysteme einschließlich lokaler Funknetze (WAS/Funk-LANs) (Vfg. 136 / 2022, geändert durch Vfg. 49 / 2023) (pdf / 384 KB)"
+  },
+  {
+    "file": "AZ_vfg36_2026.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Richtfunk/vfg36_2026.pdf?__blob=publicationFile&v=5",
+    "bytes": 114290,
+    "sha256": "de656c10a8da2fe5c80edd21a56848d2a0252586d699fa85ce3bc6b9309b519c",
+    "status": "OK",
+    "title": "Allgemeinzuteilungen von Frequenznutzungen in Bündelfunknetzen (Vfg. 36/2026) (pdf / 112 KB)"
+  },
+  {
+    "file": "AZ_vfg83_2024.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Richtfunk/vfg83_2024.pdf?__blob=publicationFile&v=4",
+    "bytes": 15762,
+    "sha256": "50adb0241790845470c236b5f5d968190934dd97840383ce6974af0b57bb7564",
+    "status": "OK",
+    "title": "Allgemeinzuteilung für Punkt-zu-Punkt-Grundstücksrichtfunk im Frequenzbereich 37 GHz – 39,5 GHz (Vfg. 83/2024) (pdf / 15 KB)"
+  },
+  {
+    "file": "AZ_vfg127_2023.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Richtfunk/vfg127_2023.pdf?__blob=publicationFile&v=3",
+    "bytes": 16799,
+    "sha256": "f6f16ed1a4f7d8e7855805c213dda91d0c748c46d18994a0be4d9daf5d342cd5",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für die Nutzung durch optische Richtfunk - und Infrarot- Funkanwendungen (Vfg. 127/2023) (pdf / 16 KB)"
+  },
+  {
+    "file": "AZ_vfg76_2025.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg76_2025.pdf?__blob=publicationFile&v=5",
+    "bytes": 30382,
+    "sha256": "3c4a40f107f1a7528c5b891eeacbe2d5b8346b42b07b0871a8b08c2e05fee365",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen im Bereich 5945 MHz - 6425 MHz für drahtlose Zugangssysteme, einschließlich lokaler Funknetze WAS/WLAN („Wireless Access Systems/Wireless Local Area Networks“) (Vfg. 76/2025) (pdf / 30 KB)"
+  },
+  {
+    "file": "AZ_vfg39_2021.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Verkehrsanwendungen/vfg39_2021.pdf?__blob=publicationFile&v=2",
+    "bytes": 20986,
+    "sha256": "79661b24f81ac03d88f8bc1bd8ae8dd1afbecc4a276f7d5c86207bbb4f0216d7",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen zur Steuerung von Baustellenampeln (Vfg.39/2021) (pdf / 20 KB)"
+  },
+  {
+    "file": "AZ_vfg89_2026.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Verkehrsanwendungen/vfg89_2026.pdf?__blob=publicationFile&v=4",
+    "bytes": 98905,
+    "sha256": "f799e423781377cfb14b4c826938bbe58020cd6c02b9bbedceb0fff04e682e7f",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für sicherheitsbezogene Funkanwendungen intelligenter Verkehrssysteme (IVS) im Frequenzbereich 5875 – 5915 MHz (Vfg. 89/2026) (pdf / 97 KB)"
+  },
+  {
+    "file": "AZ_vfg121_2022.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Verkehrsanwendungen/vfg121_2022.pdf?__blob=publicationFile&v=2",
+    "bytes": 65634,
+    "sha256": "07474412471f3430667886a7b7a4a9b5bb8d4ca18571039916b05952d80a446a",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für Kraftfahrzeug-Kurzstreckenradare im Frequenzbereich 21,65- 26,65 GHz (Vfg. 121/2022) (pdf / 64 KB)"
+  },
+  {
+    "file": "AZ_vfg99_2019.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Verkehrsanwendungen/vfg99_2019.pdf?__blob=publicationFile&v=2",
+    "bytes": 15398,
+    "sha256": "a6161e0c19d655535e9b2e819f1d0dd170da4bd3d477bb83aa62a9b64b86a17f",
+    "status": "OK",
+    "title": "Allgemeinzuteilung der Frequenz 27,285 MHz für Baustellenwarnsysteme (Vfg. 99/2019) (pdf / 15 KB)"
+  },
+  {
+    "file": "AZ_vfg62_2026.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Verkehrsanwendungen/vfg62_2026.pdf?__blob=publicationFile&v=2",
+    "bytes": 102099,
+    "sha256": "6b37fd70bd17de5335d8ca6966a9f7825c08ff7c1f7ec505e6d4cb3d5493b723",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenznutzungen für mobile Funkanwendungen der Eisenbahnen unterhalb 800 MHz (Vfg. 62/2026) (pdf / 100 KB)"
+  },
+  {
+    "file": "AZ_vfg68_2023.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Verkehrsanwendungen/vfg68_2023.pdf?__blob=publicationFile&v=2",
+    "bytes": 106881,
+    "sha256": "5b2aadd0d66fa2c4f557d622f3d8a3340e018ca7ca44b3fb5c0d330b621d3e61",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen zur Nutzung durch Zugbeeinflussungssysteme zur Sicherung des Schienenverkehrs öffentlicher Eisenbahnen und des öffentlichen Personennahverkehrs (Vfg. 68/2023 Änderung und Widerruf der Vfg. 85/2021) (pdf / 104 KB)"
+  },
+  {
+    "file": "AZ_vfg13_2025.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/Verkehrsanwendungen/vfg13_2025.pdf?__blob=publicationFile&v=3",
+    "bytes": 27107,
+    "sha256": "14612a9d9ea59d268ee3a7214e3391e15824b0fd798c856d4fd8c2a3dc87e89d",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für Kraftfahrzeug - Kurzstreckenradare im Frequenzbereich 77 – 81 GHz (Vfg. 13/2025) (pdf / 26 KB)"
+  },
+  {
+    "file": "AZ_vfg107_2025.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/SonstigeFunkanwendungen/vfg107_2025.pdf?__blob=publicationFile&v=3",
+    "bytes": 76900,
+    "sha256": "a1f619b3c410109f17282ce8e07367f8f94fef69adb983c343e7d0d684e23bee",
+    "status": "OK",
+    "title": "Allgemeinzuteilung der Frequenz 150,00 MHz für ISM-Anwendungen im Rahmen der Hochfrequenzmagnetfeld-Therapie zur Nutzung durch die Allgemeinheit (Vfg. 107/2025) (pdf / 75 KB)"
+  },
+  {
+    "file": "AZ_vfg124_2023.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/SonstigeFunkanwendungen/vfg124_2023.pdf?__blob=publicationFile&v=4",
+    "bytes": 13600,
+    "sha256": "a3e69c20678922819f4b1d6cbc80f660b600bad150ca44686dc6a948f79f0a1a",
+    "status": "OK",
+    "title": "Allgemeinzuteilung einer Frequenz für Funkanwendungen zum Auslösen von Wählvorgängen (Funkfinger) (Vfg. 124/2023) (pdf / 13 KB)"
+  },
+  {
+    "file": "AZ_vfg33_2020.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/SonstigeFunkanwendungen/vfg33_2020.pdf?__blob=publicationFile&v=2",
+    "bytes": 57443,
+    "sha256": "731a9ae5eb9027fa000f3c3bd0750b4c6f4f5dcd521e887a30021511a54ba00e",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen zur Nutzung unter Tage (Vfg. 33/2020) (pdf / 56 KB)"
+  },
+  {
+    "file": "AZ_vfg87_2020.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/SonstigeFunkanwendungen/vfg87_2020.pdf?__blob=publicationFile&v=2",
+    "bytes": 19183,
+    "sha256": "eebb0f8668bb65207742a461bcc10b560e6e024b332bb19139c57db002f1644b",
+    "status": "OK",
+    "title": "Allgemeinzuteilung für Testsignalsender zur Selbstüberprüfung von Transpondersignalempfängern in Systemen zur bedarfsgerechten Nachtkennzeichnung von Windkraftanlagen auf der Frequenz 1090 MHz (Vfg. 87/2020) (pdf / 19 KB)"
+  },
+  {
+    "file": "AZ_vfg98_2021.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/SonstigeFunkanwendungen/vfg98_2021.pdf?__blob=publicationFile&v=2",
+    "bytes": 17403,
+    "sha256": "ca348c8ddbb37aacafa692692a032bcbcd367e960857ff16bce02e86bde6377a",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen für Demonstrationsfunk für Bildungseinrichtungen (Vfg. 98/2021) (pdf / 17 KB)"
+  },
+  {
+    "file": "AZ_vfg76_2003.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/SonstigeFunkanwendungen/vfg76_2003.pdf?__blob=publicationFile&v=2",
+    "bytes": 17620,
+    "sha256": "48c259b5ef8da31619ae583ffdfe44cc82eadc960b01963f9721e125446096b4",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen in den Frequenzteilbereichen gemäß Frequenzbereichszuweisungsplanverordnung (FreqBZPV), Teil B: Nutzungsbestimmungen (NB) D138 und D150 für die Nutzung durch die Allgemeinheit für ISM-Anwendungen (Vfg. 76/2003) (pdf / 17 KB)"
+  },
+  {
+    "file": "AZ_vfg120_2022.pdf",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/SonstigeFunkanwendungen/vfg120_2022.pdf?__blob=publicationFile&v=2",
+    "bytes": 46474,
+    "sha256": "bce59156eb4878089a0170d4819ff9f053edf7000d10790154d2ddf8381fd4db",
+    "status": "OK",
+    "title": "Allgemeinzuteilung von Frequenzen zur Fernsteuerung von Modellen (Vfg. 120/2022, geändert durch Vfg. 108/2023) (pdf / 45 KB)"
+  },
+  {
+    "file": "Frequenzplan.pdf",
+    "url": "https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/202608_Frequenzplan.pdf",
+    "bytes": 7249460,
+    "sha256": "460078ec84536316b038e2f56bec3aceb7205bdb663f19a62d85d6889bacb8cd",
+    "status": "OK"
+  },
+  {
+    "file": "FreqV.html",
+    "url": "https://www.gesetze-im-internet.de/freqv/anlage.html",
+    "bytes": 474465,
+    "sha256": "db6bdd4bac08fbcc894fde3bad06d16b110113ec69132e6719274d421df60407",
+    "status": "OK"
+  }
+]

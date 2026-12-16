@@ -1,0 +1,18 @@
+{
+  "freqv": 525,
+  "plan": 1997,
+  "freqv_target": 347,
+  "plan_target": 1247,
+  "allocation_hz": 5999990000,
+  "named_nonpassive_hz": 5962910000,
+  "passive_hz": 614420000,
+  "schutz_hz": 37000000,
+  "named_nonpassive_gaps": 8,
+  "power_entries": 447,
+  "bandwidth_entries": 332,
+  "raster_entries": 335,
+  "duty_entries": 7,
+  "mod_entries": 25,
+  "blank_application": 185,
+  "parent_range_mismatches": 2
+}

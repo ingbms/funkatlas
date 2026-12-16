@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+check.js
+browser_test*
+Quellen/*.html
+Funkatlas_DE_V3.html
